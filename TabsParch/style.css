@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    direction: rtl;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    background-color: rgb(0, 13, 30);
+    color: white;
+    height: 100rem;
+}
+
+.main-center {
+    display: grid;
+    place-items: center;
+    margin-top: 10rem;
+}
+
+.container {
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.info-sec-top {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info-sec-top h2 {
+    color: magenta;
+    border-bottom: 1px solid white;
+    width: 150px;
+}
+
+.color-span {
+    color: aquamarine;
+}
+
+.container-btn-info-top {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.btn-info-top {
+    width: 150px;
+    height: 100%;
+    background: linear-gradient(45deg, rgb(0, 47, 109), rgb(0, 13, 30));
+    color: white;
+    border-radius: 10px;
+}
+
+.info-sec-top p {
+    font-size: 20px;
+}
+
+.info-parch {
+    width: 100%;
+    height: 80vh;
+}
+
+.btns-selection-section {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+}
+
+.btn-select {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: linear-gradient(45deg, cadetblue, rgb(0, 13, 30));
+    color: white;
+    transition: all 0.5s ease;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.active-btn {
+    width: 100%;
+    height: 100%;
+    background: rgb(0, 44, 54);
+}
+
+.content {
+    display: none;
+}
+
+.information-content {
+    padding-top: 30px;
+    padding-inline: 150px;
+    width: 100%;
+    height: 85%;
+    background-color: rgb(0, 44, 54);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.content img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.hash-download {
+    background: linear-gradient(rgb(16, 198, 16), transparent);
+    border: 1px solid white;
+    width: 80%;
+    height: 40px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.hash-download button {
+    margin-top: 3px;
+    width: 30px;
+    height: 30px;
+    background-color: lightgreen;
+    border: 1px solid black;
+}
+
+.download-link {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.left-link {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.download-justify {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.download-link-tag {
+    border-radius: 10px;
+    background-color: rgb(0, 0, 113);
+    color: white;
+}
+
+.download-link-tag h5 {
+    background-color: white;
+    color: black;
+    width: 80px;
+    padding: 5px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.content-active {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    animation: load 0.8s ease forwards;
+}
+
+@keyframes load {
+    0% {
+        transform: translateY(2rem);
+    }
+}
+
+@media (max-width:992px) {
+    .container-btn-info-top .btn-info-top {
+        width: 100px;
+    }
+
+    .btns-selection-section {
+        width: 100%;
+    }
+
+    .information-content {
+        height: 600px;
+    }
+
+    .download-link {
+        width: 450px;
+        height: 50px;
+        font-size: 12px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+    .left-link {
+        margin-left: 10px;
+        width: 250px;
+    }
+}
+
+@media (max-width:768px) {
+    body{
+        font-size: 10px;
+    }
+    .container-btn-info-top .btn-info-top {
+        width: 50px;
+        font-size: 10px;
+    }
+
+    .info-sec-top p{
+        font-size: 14px;
+    }
+
+    .btns-selection-section {
+        width: 100%;
+    }
+
+    .information-content {
+        width: 500px;
+        height: 600px;
+        padding-inline: 10px;
+    }
+
+    .download-link {
+        margin-top: 40px;
+        width: 100%;
+        height: 50px;
+        font-size: 12px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .left-link {
+        width: 150px;
+    }
+
+    .left-link h5{
+        width: 50px;
+    }
+}

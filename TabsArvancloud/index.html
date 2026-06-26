@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TabsArvanclouds</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <main class="main-container">
+        <div class="top-info-container">
+            <h1> میرورهای نرم‌افزاری لینوکس روی ابر </h1>
+            <h3> مخزن نرم‌افزاری لینوکس ابر آروان، مجموعه‌ای کامل از ریپازیتوری‌های محبوب‌ترین توزیع‌های گنو/لینوکس است
+                که بر بستر ابری ذخیره شده‌ تا شما بتوانید آخرین به‌روزرسانی‌ها و تغییرات نرم‌افزاری را از نزدیک‌ترین
+                نقطه‌ی جغرافیایی دریافت کنید.
+            </h3>
+            <br>
+            <h3> در حال حاضر ابر آروان ریپازیتوری‌های اصلی اوبونتو، دبیان، سنت او‌اس، آرچ لینوکس، لینوکس آلپاین، مانجارو
+                و اپن‌سوزه را روی <span>زیرساخت ابری</span> خود میزبانی می‌کند و آن‌ها را در دسترس جامعه کاربری قرار
+                می‌دهد. </h3>
+        </div>
+        <section class="sec-tabs-container">
+            <div class="sec-info">
+                <h1> ریپازیتوری‌های سریع و به‌روز گنو/لینوکس </h1>
+                <h3> با استفاده از کامندهای زیر، مخازن نرم‌افزاری لینوکس ابر آروان را به سیستم‌عامل‌های خود اضافه کنید.
+                </h3>
+            </div>
+            <article class="arvanclouds-tab">
+                <div class="btn-tab-container">
+                    <button class="tab-btn active-tab" data-id="Ubuntu">Ubuntu</button>
+                    <button class="tab-btn" data-id="Debian">Debian</button>
+                    <button class="tab-btn" data-id="Alphine">Alphine</button>
+                    <button class="tab-btn" data-id="Arch">Arch</button>
+                    <button class="tab-btn" data-id="Manjaro">Manjaro</button>
+                    <button class="tab-btn" data-id="CentOS">CentOS</button>
+                </div>
+                <div class="btn-tab-info">
+                    <div class="flex-tab-info active-section" id="Ubuntu">
+                        <div class="tab-info-items">
+                            <h3> با ویرایش فایل زیر مقادیر مربوط به مخزن ابر آروان را جایگزین کنید: </h3>
+                            <div class="copy-sec-tab-items">
+                                <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                <p> sudo nano /etc/apt/sources.list </p>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <h3> با توجه به نسخه‌ی دبیان خود، مقدار <RELEASE>را تغییر دهید. </h3>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> deb http://mirror.arvancloud.ir/ubuntu <RELEASE> universe </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <h3>مثال:</h3>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> deb http://mirror.arvancloud.ir/ubuntu focal universe</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <h3> نسخه‌های موجود: </h3>
+                                <div class="exist-version">
+                                    <ul class="list-version">
+                                        <li> 25.04 (Plucky Puffin) </li>
+                                        <li> 24.10 (Oracular Oriole) </li>
+                                        <li> 24.04 (Noble Numbat) </li>
+                                        <li> 22.10 (Kinetic Kudu) </li>
+                                        <li> 22.04 LTS (Jammy Jellyfish) </li>
+                                        <li> 20.04 LTS (Focal Fossa) </li>
+                                        <li> 18.04 LTS (Bionic Beaver) </li>
+                                        <li> 16.04 LTS (Xenial Xerus) </li>
+                                        <li> 14.04 LTS (Trusty Tahr) </li>
+                                    </ul>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="flex-tab-info" id="Debian">
+                        <div class="tab-info-items">
+                            <h3> با ویرایش فایل زیر مقادیر مربوط به مخزن ابر آروان را جایگزین کنید: </h3>
+                            <div class="copy-sec-tab-items">
+                                <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                <p> sudo nano /etc/apt/sources.list </p>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <h3> با توجه به نسخه‌ی دبیان خود، مقدار <RELEASE>را تغییر دهید. </h3>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> deb http://mirror.arvancloud.ir/debian <RELEASE> main </p>
+                                </div>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> deb http://mirror.arvancloud.ir/debian-security <RELEASE>-security main </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <h3> مثال : </h3>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> deb http://mirror.arvancloud.ir/debian bullseye main </p>
+                                </div>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> deb http://mirror.arvancloud.ir/debian-security bullseye-security main </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <h3> نسخه‌های موجود: </h3>
+                                <div class="exist-version">
+                                    <ul class="list-version">
+                                        <li> Debian 13 (Trixie) </li>
+                                        <li> Debian 12 (Bookworm) </li>
+                                        <li> Debian 11 (bullseye) </li>
+                                        <li> Debian 10 (buster) </li>
+                                        <li> Debian 9 (stretch) </li>
+                                    </ul>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="flex-tab-info" id="Alphine">
+                        <div class="tab-info-items">
+                            <h3> با ویرایش فایل زیر مقادیر مربوط به مخزن ابر آروان را جایگزین کنید: </h3>
+                            <div class="copy-sec-tab-items">
+                                <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                <p> vi /etc/apk/repositories </p>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <p> مقادیر موجود در فایل را کامنت کنید (ابتدای خطوط # قرار دهید) و مقدار زیر را با توجه
+                                    به ورژن مورد نظر خود اضافه کنید. </p>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> https://mirror.arvancloud.ir/alpine/<VERSION>/main </p>
+                                </div>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv">Copy</button>
+                                    <p> https://mirror.arvancloud.ir/alpine/<VERSION>/community </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <h3> مثال : </h3>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> https://mirror.arvancloud.ir/alpine/v3.15/main </p>
+                                </div>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> https://mirror.arvancloud.ir/alpine/v3.15/community </p>
+                                </div>
+                            </div>
+                            <div class="tab-info-items">
+                                <p> سپس دستور زیر را اجرا کنید تا اطلاعات مربوط به بسته‌های موجود در مخزن ابر آروان روی
+                                    سیستم شما اعمال شود: </p>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> apk update </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <h3> نسخه‌های موجود: </h3>
+                                <div class="exist-version">
+                                    <ul class="list-version">
+                                        <li> v3.0 </li>
+                                        <li> v3.1 </li>
+                                        <li> v3.10 </li>
+                                        <li> v3.11 </li>
+                                        <li> v3.12 </li>
+                                        <li> v3.13 </li>
+                                        <li> v3.14 </li>
+                                        <li> v3.15 </li>
+                                        <li> v3.2 </li>
+                                        <li> v3.3 </li>
+                                        <li> v3.4 </li>
+                                        <li> v3.5 </li>
+                                        <li> v3.6 </li>
+                                        <li> v3.7 </li>
+                                        <li> v3.8 </li>
+                                        <li> v3.9 </li>
+                                        <li> v3.16 </li>
+                                        <li> v3.17 </li>
+                                        <li> v3.18 </li>
+                                        <li> v3.19 </li>
+                                        <li> v3.20 </li>
+                                        <li> v3.21 </li>
+                                    </ul>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="flex-tab-info" id="Arch">
+                        <div class="tab-info-items">
+                            <h3> با ویرایش فایل زیر مقادیر مربوط به مخزن ابر آروان را جایگزین کنید: </h3>
+                            <div class="copy-sec-tab-items">
+                                <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                <p> sudo nano /etc/pacman.d/mirrorlist </p>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <p> مقادیر موجود در فایل را کامنت کنید (ابتدای خطوط # قرار دهید) و مقدار زیر را اضافه
+                                    کنید. </p>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> Server = https://mirror.arvancloud.ir/archlinux/$repo/os/$arch </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <h3> سپس دستور زیر را اجرا کنید تا اطلاعات مربوط به بسته‌های موجود در مخزن ابر آروان روی
+                                    سیستم شما اعمال شود: </h3>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> sudo pacman -Syyu </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="flex-tab-info" id="Manjaro">
+                        <div class="tab-info-items">
+                            <h3> با ویرایش فایل زیر مقادیر مربوط به مخزن ابر آروان را جایگزین کنید: </h3>
+                            <div class="copy-sec-tab-items">
+                                <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                <p> sudo nano /etc/pacman.d/mirrorlist </p>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <p> مقادیر موجود در فایل را کامنت کنید (ابتدای خطوط # قرار دهید) و مقدار زیر را اضافه
+                                    کنید. </p>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> Server = https://mirror.arvancloud.ir/manjaro/stable/$repo/$arch </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <h3> سپس دستور زیر را اجرا کنید تا اطلاعات مربوط به بسته‌های موجود در مخزن ابر آروان روی
+                                    سیستم شما اعمال شود: </h3>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> sudo pacman -Syyu </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="flex-tab-info" id="CentOS">
+                        <div class="tab-info-items">
+                            <h3> با ویرایش فایل زیر مقادیر مربوط به مخزن ابر آروان را جایگزین کنید: </h3>
+                            <div class="copy-sec-tab-items">
+                                <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                <p> sudo vi /etc/yum.repo.d/ </p>
+                            </div>
+                            <p style="width: 80%;"> ابتدا خطوطی که ابتدای آن‌ها mirrorlist است را کامنت کنید (کاراکتر #
+                                را در ابتدای آن قرار
+                                دهید) و خطوطی که ابتدای آن‌ها baseurl# است از حالت کامنت خارج کنید (کاراکتر # را از
+                                ابتدای خط حذف کنید) سپس آدرس را مطابق زیر تغییر دهید.
+                            </p>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <p> برای CentOS 7: </p>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> baseurl=http://mirror.arvancloud.ir/centos/$releasever/os/$basearch/ </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <p> برای CentOS 8: </p>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                        <p> baseurl=http://mirror.arvancloud.ir/$contentdir/$releasever/BaseOS/$basearch/os/
+                                        </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <p> برای عملکرد صحیح مخزن در CentOS 8 دستورهای زیر را نیز اجرا کنید: </p>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> echo 8-stream | sudo tee /etc/yum/vars/releasever </p>
+                                </div>
+                                <div class="copy-sec-tab-items">
+                                    <button class="copyDiv"><i class="bi bi-copy"></i></button>
+                                    <p> sudo dnf update --allowerasing </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="tab-info-items">
+                                <h3> نسخه‌های موجود: </h3>
+                                <div class="exist-version">
+                                    <ul class="list-version">
+                                        <li> CentOS 7 </li>
+                                        <li> CentOS 8 </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
